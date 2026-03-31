@@ -75,7 +75,7 @@ export default function nav() {
 
     const uniqueBrands = [...new Set(phones.map(phone => phone.brand))];
 
-
+        
 
 
 
@@ -98,7 +98,7 @@ export default function nav() {
                     {
                         uniqueBrands.map((b, i) => (
                             <li
-                                className=" hover:text-blue-400 transition"
+                            className=" hover:text-blue-400 transition"
                                 onClick={() => setBrand(phones.filter(({ brand }) => brand == b))}
                                 key={i}
                             >
